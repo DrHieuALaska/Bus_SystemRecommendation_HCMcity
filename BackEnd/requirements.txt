@@ -1,0 +1,8 @@
+flask
+flask-cors
+gunicorn
+networkx
+numpy
+pandas
+python-dotenv
+requests
