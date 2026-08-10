@@ -1,0 +1,76 @@
+.goong-style-control {
+  position: absolute;
+  top: 16px;
+  right: 60px;
+  z-index: 5;
+}
+
+.goong-style-toggle {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-pop);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.goong-style-toggle:hover {
+  background: #f6f8f5;
+}
+
+.goong-style-toggle:active {
+  transform: scale(0.96);
+}
+
+.goong-style-menu {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  width: 168px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-panel);
+  overflow: hidden;
+}
+
+.goong-style-header {
+  padding: 10px 12px 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.goong-style-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  background: none;
+  border: none;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+}
+
+.goong-style-item:hover {
+  background: #f6f8f5;
+}
+
+.goong-style-item.active {
+  color: var(--green-live);
+  font-weight: 600;
+}

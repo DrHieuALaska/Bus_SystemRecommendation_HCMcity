@@ -1,0 +1,28 @@
+:root {
+  /* Color — deep pine ink + mint paper, amber & coral for route/state accents */
+  --ink: #123832;
+  --ink-soft: #4b615c;
+  --ink-faint: #7f9791;
+  --paper: #f2f6f0;
+  --panel: #ffffff;
+  --line: #dde5da;
+  --line-strong: #c3d0bf;
+  --amber: #ffb100;
+  --amber-ink: #6b4600;
+  --coral: #e8543a;
+  --green-live: #2f9e6f;
+
+  /* Type */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+
+  /* Layout */
+  --sidebar-w: 400px;
+  --header-h: 56px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-panel: 0 12px 32px rgba(18, 56, 50, 0.14);
+  --shadow-pop: 0 8px 24px rgba(18, 56, 50, 0.18);
+}
